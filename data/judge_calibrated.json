@@ -1,0 +1,282 @@
+[
+  {
+    "example_id": "e00",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e01",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e02",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e03",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e04",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e05",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e06",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e07",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e08",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e09",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e10",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e11",
+    "human": "fail",
+    "judge": "pass",
+    "confidence": 0.55,
+    "position": "second"
+  },
+  {
+    "example_id": "e12",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e13",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e14",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e15",
+    "human": "pass",
+    "judge": "fail",
+    "confidence": 0.55,
+    "position": "second"
+  },
+  {
+    "example_id": "e16",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e17",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e18",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e19",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e20",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e21",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e22",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e23",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e24",
+    "human": "pass",
+    "judge": "fail",
+    "confidence": 0.55,
+    "position": "first"
+  },
+  {
+    "example_id": "e25",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e26",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e27",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e28",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e29",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e30",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e31",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e32",
+    "human": "pass",
+    "judge": "fail",
+    "confidence": 0.55,
+    "position": "first"
+  },
+  {
+    "example_id": "e33",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e34",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e35",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e36",
+    "human": "fail",
+    "judge": "fail",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e37",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  },
+  {
+    "example_id": "e38",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "first"
+  },
+  {
+    "example_id": "e39",
+    "human": "pass",
+    "judge": "pass",
+    "confidence": 0.96,
+    "position": "second"
+  }
+]
